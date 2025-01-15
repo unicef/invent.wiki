@@ -1,3 +1,12 @@
+## INVENT 4.0.3
+Deployed: 2025-01-15
+
+### Bug fixes
+- Fixed a bug that caused admin exports to fail where lead and supporting sector values were missing from initiative data
+- Fixed a bug that prevented update of initiatives where there are gaps in the version history
+
+***
+
 ## INVENT 4.0.2
 Deployed: 2025-01-14
 
