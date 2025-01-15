@@ -1,3 +1,11 @@
+## INVENT 4.0.2
+Deployed: 2025-01-14
+
+### Config changes
+- Updated SMTP settings to reflect new infra
+
+***
+
 ## INVENT 4.0.1
 Deployed: 2025-01-07
 
@@ -14,6 +22,8 @@ Deployed: 2025-01-07
 ### Administration
 - Added configuration option to reduce spam by sending all new taxonomy requests (software, hardware,... ) to INVENT team email address instead of all superusers
 
+***
+
 ## INVENT 4.0.0
 Deployed: 2023-09-27
 
@@ -23,6 +33,8 @@ Deployed: 2023-09-27
 - Update supporting libraries
 - Replace legacy authentication system
 - Upgrade Postgres to v14
+
+***
 
 ## INVENT 3.9.0
 Deployed: 2023-09-14
@@ -39,6 +51,8 @@ Solutions
 - Minor email wording tweaks
 - Improved application performance monitoring
 - Fix a bug due to duplicate user entries
+
+***
 
 ## INVENT 3.8.0
 Deployed: 2023-09-11
@@ -65,6 +79,8 @@ The notion of a solution previously existed in INVENT to model the solutions in 
 - Improve synchronisation of INVENT's user list (displayed when you add a team member) with UNICEF's directory (technical improvement)
 - Improve management of translation texts during deployments (technical improvement)
 
+***
+
 ## INVENT 3.7.0
 Deployed: 2023-08-11
 
@@ -81,6 +97,8 @@ Other
 ### Breadcrumbs
 Improve UX when viewing initiatives by using Initiatives as the breadcrumbs text instead of My initiatives. (Unfortunately, for technical reasons, this value is shared, so this change fixes most page views (in the inventory) but means that the My initiatives page shows Initiatives and links to the Inventory)
 
+***
+
 ## INVENT 3.6.1
 Deployed: 2023-08-04
 
@@ -92,6 +110,8 @@ Improve admin user export (prevent timeout on larger exports, include job title 
 ### Fixes
 - Fix inconsistent history for initiatives published before November 2021
 
+***
+
 ## INVENT 3.5.1
 Deployed: 2023-07-13
 
@@ -99,6 +119,8 @@ Deployed: 2023-07-13
 - Some last updated dates were incorrectly displayed
 - Initiatives sometimes momentarily display incorrect/cached information (under investigation)
 - Focal point contact details sometimes missing from initiative header section
+
+***
 
 ## INVENT v3.5.0
 Deployed: 2023-07-11
@@ -119,6 +141,8 @@ Improvements to focal point selection UX
 
 ### Other
 - Use same (smaller) logo everywhere
+
+***
 
 ## INVENT v3.4.0
 Deployed: 2023-05-31
@@ -150,11 +174,14 @@ Deployed: 2023-05-31
 - Improve API for Magasin integration
 - Essential security improvements
 
+***
 
 ## INVENT Migration
 Performed: 2023-05-04
 
 - INVENT was migrated to a UNICEF-standard hosting setup to improve reliability and scalability, reduce vendor lock-in.
+
+***
 
 ## INVENT v3.3.1
 Deployed: 2022-06-01
@@ -162,25 +189,35 @@ Deployed: 2022-06-01
 - Innovation Performance Portal improvements for Windows users who have activated text scaling
 - Improved developer-facing documentation
 
+***
+
 ## INVENT v3.1.23
 Deployed: 2022-04-11
 
 -Innovation Performance Portal embed mechanism added but not exposed
+
+***
 
 ## INVENT v3.1.6
 Deployed: 2022-03-22
 
 - API changes for Innovation Performance indicators
 
+***
+
 ## INVENT v3.1.6
 Deployed: 2022-03-11
 
 - Admins can now generate larger initiative exports asynchronously. This avoids the timeout that prevented exports of large sets of initiatives.
 
+***
+
 ## INVENT v3.1.3
 Deployed: 2022-03-11
 
 - Bug fix: Initiatives list now appears again on home page and country page maps
+
+***
 
 ## INVENT v3.1.1
 Deployed: 2022-03-10
@@ -194,6 +231,8 @@ Maintenance release with enhanced API for future data visualizations
 - Translation engine fixes
 - Problem statements now appear correctly in portfolio manager exports
 
+***
+
 ## INVENT v2.9.6
 Deployed: 2022-02-02
 
@@ -206,6 +245,8 @@ Deployed: 2022-02-02
 - Fixed a bug that sometimes prevented accessing a published initiative directly via saved/shared URL
 - Other minor bug fixes and improvements
 
+***
+
 ## INVENT v2.9.4
 Deployed: 2022-01-05
 
@@ -213,6 +254,8 @@ Deployed: 2022-01-05
 - Some initiatives showed erroneous predicted end dates as the 01-01-1970. These have been removed, and the bug that caused this date to appear has been fixed
 - An error that caused the export of some EAPRO initiatives to fail has been fixed (cause: special characters in text fields, possibly due to an import glitch)
 - Minor bug fixes and improvements
+
+***
 
 ## INVENT v2.8.4
 Deployed: 2021-11-09
@@ -234,6 +277,8 @@ Deployed: 2021-11-09
 - Made number of initiatives per page setting global (applies wherever lists are paginated)
 - All support requests via the widget are now sent to invent@unicef.org and subsequently to the ticket tracking system to ensure that the correct admin can respond
 
+***
+
 ## INVENT v2.4.6
 Deployed: 2021-08-24
 
@@ -250,6 +295,8 @@ Deployed: 2021-08-24
 
 ### Other
 - Various fixes and improvements
+
+***
 
 ## INVENT v2.3.0
 Deployed: 2021-08-04
